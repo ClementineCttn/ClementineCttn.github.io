@@ -10,14 +10,6 @@ link-citations: true
 
 [\<- Back to home page](http://clementinecttn.github.io/)
 
-## Future presentations
-
-- **2 September 2026**: [From here to there: investigating the effects of residential relocation trade-offs on urban economic segregation](https://clementinecttn.github.io/RGS2026/RGS_equivalence.html), Royal Geographical Society Annual Meeting, London, UK
-
-- **11 September 2026**: Synthetic populations, synthetic cities and the spatio-temporal effects of urban inequality and segregation, Behave summer school on agend-based modelling, Brescia, Italy.
-
-- **9-13 November 2026**: Workshop: Updating urban segregation computation with R in Delft, NL. More info: [erc-segue.nl/Workshop](https://erc-segue.nl/Workshop)
-
 
 ## Current projects
 
@@ -25,17 +17,16 @@ link-citations: true
 
 - [Rbanism](http://rbanism.org): empowering urbanism researchers, students, educators and practitioners to use open-source software and related open-science practices effectively and with confidence. This community project raises awareness, stimulates engagement and builds capacity by demonstrating the benefits of reproducibility, automation and scalability for urbanism research, education and practice.
 
-
 ## Recent publications
 
-- **July 2026** [@san2026inequality]: This article addresses the social housing mediation between economic inequality and income-based urban segregation. It focuses on the Netherlands, where residential access to social housing is partially insulated from market mechanisms and shaped instead by institutional allocation rules. Using longitudinal microdata for all Dutch municipalities between 2011 and 2024, we examine how the size, spatial distribution and socio-economic composition of the social housing sector condition urban segregation patterns. Our results show that social housing can substantially reduce segregation when it is broadly accessible across income groups and spatially integrated within cities. By contrast, when social housing is both geographically concentrated and socially residualized, segregation is significantly higher. Under the most favourable social-housing configurations, predicted segregation levels are one third lower than under the least favourable ones, even at identical levels of economic inequality. 
+- **December 2026** [@rbanism2026]: In this article, we argue that systematic literature reviews (SLR) are an opportunity to advance knowledge in urbanism, but to make them accepted as valuable scientific contributions by journal editors, reviewers and readers, we need to 1/ demonstrate their added value for the type of tasks that they are efficient for, i.e. providing a reproducible, traceable, transparent, and comprehensive overview of the literature on a particular domain, answering a research question with publication-based data; 2/ develop a semi-automated study protocol to conduct SLRs effectively; 3/ abide by the highest scientific standards of literature reviews–in terms of methodology, openness and reproducibility. We contribute to this endeavour by offering an open source framework including guidance, tools and examples which tailor SLRs to urbanism questions (acknowledging for instance the importance of place, space and scale) and by operationalising SLR guidelines into a diversity of reproducible workflows which are easy-to-use and open-source. Indeed, we provide in a companion document a number of R scripts which automate the approach we describe in the text.
 
-- **June 2026** [@cottineau2026quand]: This chapter follows the text of Charlotte Lagrange's play "Quand la ville se lève" in the Art and Science collection "Pourparlers". For this piece, I was invited to reflect on the mechanisms and scales of gentrification, from a scientific point of view complementary to the artistic take with which the playwright approached them, and for a braod audience.
+-  **September 2026** [@san2026inequality]: This article addresses the social housing mediation between economic inequality and income-based urban segregation. It focuses on the Netherlands, where residential access to social housing is partially insulated from market mechanisms and shaped instead by institutional allocation rules. Using longitudinal microdata for all Dutch municipalities between 2011 and 2024, we examine how the size, spatial distribution and socio-economic composition of the social housing sector condition urban segregation patterns. Our results show that social housing can substantially reduce segregation when it is broadly accessible across income groups and spatially integrated within cities. By contrast, when social housing is both geographically concentrated and socially residualized, segregation is significantly higher. Under the most favourable social-housing configurations, predicted segregation levels are one third lower than under the least favourable ones, even at identical levels of economic inequality.
+
 
 - **May 2026** [@janssen2026residential]: In this article, we address the effects of gentrification on residential mobility, with a particular attention given to the diverse socio-spatial trajectories of individuals moving into or out of gentrifying neighborhoods. We employ a multi-channel sequence analysis to track the movement trajectories of individuals within the Rotterdam region, focusing specifically on those who relocated to or from neighborhoods identified as gentrifying by policymakers, examining how these trajectories intersect with other life-course characteristics of individuals. Our findings showcase that residential mobility in gentrifying neighborhoods does not follow a straightforward vacancy chain of low-income households moving out and gentrifiers moving in. Instead, gentrifiers increasingly move within these neighborhoods, gradually limiting the housing opportunities of low-income individuals.
 
 - **January 2026** [@cottineau2026rethinking]: This is a review of the book "Rethinking Spatial Inequality", by Linda M. Lobao and Gregory Hooks.
-
 
 
 ## References
